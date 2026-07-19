@@ -1,7 +1,6 @@
 
 # 🛒 Shopmate - Frontend E-commerce Application
 
-![Shopmate Banner](https://via.placeholder.com/1200x400?text=Shopmate+E-commerce)
 
 ## 📌 Overview
 
