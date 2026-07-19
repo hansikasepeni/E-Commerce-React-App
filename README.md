@@ -1,8 +1,8 @@
 
-# 🛒 Shopmate - Frontend E-commerce Application
+# Shopmate - Frontend E-commerce Application
 
 
-## 📌 Overview
+## Overview
 
 **Shopmate** is a modern and responsive frontend e-commerce application built using **React.js**. 
 
@@ -12,20 +12,19 @@ The main goal of this project was to understand real-world frontend development 
 
 ---
 
-## ✨ Features
+## Features
 
-✅ Responsive e-commerce user interface  
-✅ Product listing and category-based sections  
-✅ Product details page  
-✅ Add to cart functionality  
-✅ Dynamic navigation using React Router  
-✅ Reusable React components  
-✅ Clean and structured project architecture  
-✅ Mobile-friendly design  
+ .Responsive e-commerce user interface  
+ .Product listing and category-based sections  
+ .Product details page  
+ .Add to cart functionality  
+ .Dynamic navigation using React Router  
+ .Reusable React components  
+ .Clean and structured project architecture  
+ .Mobile-friendly design  
 
 ---
-
-## 🚀 Technologies Used
+##  Technologies Used
 
 ### Frontend:
 - React.js
@@ -41,7 +40,7 @@ The main goal of this project was to understand real-world frontend development 
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 
@@ -74,7 +73,7 @@ Shopmate/
 
 ---
 
-## ⚙️ Installation & Setup
+##  Installation & Setup
 
 Clone the repository:
 
@@ -108,7 +107,7 @@ http://localhost:3000
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 While building Shopmate, I gained practical experience in:
 
@@ -124,7 +123,7 @@ This project helped me strengthen my frontend development skills and move toward
 ---
 
 
-## 🔮 Future Improvements
+## Future Improvements
 
 * User authentication
 * Backend integration
@@ -135,7 +134,7 @@ This project helped me strengthen my frontend development skills and move toward
 
 ---
 
-## 👨‍💻 Author
+##  Author
 
 **Hansika**
 
