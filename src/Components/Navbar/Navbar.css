@@ -1,0 +1,179 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+.navbar{
+position:sticky;
+top:0;
+z-index:999;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 8%;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+}
+
+.logo{
+text-decoration:none;
+color:#111;
+}
+
+.logo h2{
+font-size:32px;
+letter-spacing:5px;
+font-weight:800;
+transition:.3s;
+}
+
+.logo:hover{
+color:#ff4141;
+}
+
+.nav-links{
+display:flex;
+list-style:none;
+gap:40px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+font-size:16px;
+position:relative;
+transition:.3s;
+}
+
+.nav-links a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-6px;
+width:0%;
+height:2px;
+background:#ff4141;
+transition:.3s;
+}
+
+.nav-links a:hover::after,
+.nav-links .active::after{
+width:100%;
+}
+
+.nav-links a:hover{
+color:#ff4141;
+}
+
+.nav-icons{
+display:flex;
+align-items:center;
+gap:22px;
+font-size:22px;
+}
+
+.nav-icons svg{
+cursor:pointer;
+transition:.3s;
+}
+
+.nav-icons svg:hover{
+color:#ff4141;
+transform:scale(1.15);
+}
+
+.cart-icon{
+position:relative;
+color:#111;
+}
+
+.cart-icon span{
+position:absolute;
+top:-10px;
+right:-10px;
+width:20px;
+height:20px;
+background:#ff4141;
+border-radius:50%;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:11px;
+color:white;
+font-weight:bold;
+}
+
+.search-bar{
+padding:18px;
+background:#fafafa;
+display:flex;
+justify-content:center;
+border-top:1px solid #eee;
+animation:fade .3s ease;
+}
+
+.search-bar input{
+width:65%;
+max-width:700px;
+padding:14px 20px;
+border-radius:30px;
+border:1px solid #ddd;
+font-size:16px;
+outline:none;
+}
+
+.menu-icon{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(-10px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+.menu-icon{
+display:block;
+}
+
+.nav-links{
+position:fixed;
+top:75px;
+right:-100%;
+width:240px;
+height:100vh;
+background:white;
+flex-direction:column;
+padding:40px;
+gap:30px;
+transition:.4s;
+box-shadow:-5px 0 20px rgba(0,0,0,.08);
+}
+
+.nav-links.active{
+right:0;
+}
+
+.search-bar input{
+width:95%;
+}
+
+.logo h2{
+font-size:26px;
+}
+
+}
