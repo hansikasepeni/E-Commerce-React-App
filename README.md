@@ -1,6 +1,4 @@
-Create a file named **`README.md`** in your Shopmate project folder and paste this:
 
-```md
 # 🛒 Shopmate - Frontend E-commerce Application
 
 ![Shopmate Banner](https://via.placeholder.com/1200x400?text=Shopmate+E-commerce)
